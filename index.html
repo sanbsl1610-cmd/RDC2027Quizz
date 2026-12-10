@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Republic Day Celebrations 2027 Quiz | Central Railway Sr Sec (EM) School, Bhusawal</title>
+<script src="scorm_api.js"></script>
+<script src="quiz_data.js"></script>
+<style>
+  :root {
+    --saffron: #FF9933;
+    --saffron-dark: #e67e22;
+    --white: #FFFFFF;
+    --green: #138808;
+    --green-dark: #0e6b06;
+    --navy: #000080;
+    --navy-light: #1a237e;
+    --gold: #D4AF37;
+    --bg-cream: #FFFDF9;
+    --text-dark: #1e293b;
+    --text-muted: #475569;
+    --card-shadow: 0 12px 32px rgba(0, 0, 128, 0.12);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  body {
+    background: linear-gradient(135deg, #fff3e0 0%, #ffffff 50%, #e8f5e9 100%);
+    min-height: 100vh;
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+
+  /* Top Tricolor Strip */
+  .tricolor-bar {
+    height: 8px;
+    width: 100%;
+    background: linear-gradient(90deg, var(--saffron) 0%, var(--saffron) 33.3%, #ffffff 33.3%, #ffffff 66.6%, var(--green) 66.6%, var(--green) 100%);
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .app-container {
+    width: 100%;
+    max-width: 960px;
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--card-shadow);
+    overflow: hidden;
+    border: 2px solid rgba(0, 0, 128, 0.1);
+    position: relative;
+  }
+
+  /* Header Bar during Quiz */
+  .quiz-header {
+    background: linear-gradient(90deg, var(--navy) 0%, var(--navy-light) 100%);
+    color: white;
+    padding: 14px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .quiz-header .school-mini {
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .status-badges {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .badge {
+    background: rgba(255, 255, 255, 0.16);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1px solid rgba(255,255,255,0.25);
+  }
+
+  .badge.score-badge {
+    background: var(--saffron);
+    color: #111;
+    border: none;
+    font-weight: 800;
+  }
+
+  /* Slide Area */
+  .slide {
+    display: none;
+    padding: 32px 36px;
+    animation: fadeIn 0.4s ease-out;
+  }
+
+  .slide.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Slide 1: Colorful Welcome Slide */
+  .welcome-banner {
+    background: linear-gradient(135deg, #FF9933 0%, #ff7043 28%, #ffffff 50%, #43a047 72%, #138808 100%);
+    padding: 4px;
+    border-radius: 18px;
+    margin-bottom: 24px;
+  }
+
+  .welcome-inner {
+    background: linear-gradient(180deg, #ffffff 0%, #fffaf2 55%, #f2fbf3 100%);
+    border-radius: 15px;
+    padding: 30px 26px;
+    text-align: center;
+    position: relative;
+  }
+
+  .chakra-emblem {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    border: 3px solid var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    color: var(--navy);
+    background: #fff;
+    box-shadow: 0 4px 14px rgba(0, 0, 128, 0.15);
+    animation: spinSlow 24s linear infinite;
+  }
+
+  @keyframes spinSlow {
+    100% { transform: rotate(360deg); }
+  }
+
+  .school-title-main {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--navy);
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 6px;
+    line-height: 1.25;
+  }
+
+  .rdc-tag {
+    display: inline-block;
+    background: linear-gradient(90deg, var(--saffron), #ff6f00);
+    color: #fff;
+    font-weight: 700;
+    padding: 6px 18px;
+    border-radius: 30px;
+    font-size: 0.92rem;
+    letter-spacing: 0.8px;
+    margin-bottom: 14px;
+    box-shadow: 0 3px 10px rgba(255, 153, 51, 0.35);
+  }
+
+  .wishes-box {
+    background: linear-gradient(135deg, rgba(255,153,51,0.12), rgba(255,255,255,0.9), rgba(19,136,8,0.12));
+    border-left: 5px solid var(--saffron);
+    border-right: 5px solid var(--green);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin: 14px auto 18px;
+    max-width: 760px;
+  }
+
+  .wishes-box h2 {
+    color: var(--green-dark);
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+  }
+
+  .wishes-box p {
+    color: var(--text-dark);
+    font-size: 1.02rem;
+    line-height: 1.6;
+  }
+
+  .wishes-sign {
+    margin-top: 10px;
+    font-weight: 700;
+    color: var(--navy);
+    font-size: 1rem;
+  }
+
+  /* Marking Scheme Card */
+  .rules-card {
+    background: #f8fafc;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-bottom: 22px;
+    text-align: left;
+  }
+
+  .rules-card h3 {
+    color: var(--navy);
+    font-size: 1.08rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .rules-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+  }
+
+  .rule-pill {
+    background: white;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    font-size: 0.92rem;
+    font-weight: 600;
+  }
+
+  .rule-pill.plus { border-left: 4px solid var(--green); color: var(--green-dark); }
+  .rule-pill.minus { border-left: 4px solid #dc2626; color: #b91c1c; }
+  .rule-pill.neutral { border-left: 4px solid var(--navy); color: var(--navy); }
+
+  /* Registration Form */
+  .reg-form {
+    background: #ffffff;
+    border: 2px solid var(--navy);
+    border-radius: 16px;
+    padding: 24px;
+    max-width: 680px;
+    margin: 0 auto;
+    text-align: left;
+  }
+
+  .reg-form h3 {
+    color: var(--navy);
+    margin-bottom: 16px;
+    text-align: center;
+    font-size: 1.2rem;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  @media (min-width: 600px) {
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+  }
+
+  .form-group {
+    margin-bottom: 14px;
+  }
+
+  .form-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: var(--text-dark);
+    font-size: 0.94rem;
+  }
+
+  .form-group input,
+  .form-group select {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid #94a3b8;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus {
+    border-color: var(--navy);
+    box-shadow: 0 0 0 3px rgba(0, 0, 128, 0.12);
+  }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 28px;
+    border-radius: 12px;
+    font-size: 1.04rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+  }
+
+  .btn-primary {
+    background: linear-gradient(90deg, var(--navy), var(--navy-light));
+    color: white;
+    box-shadow: 0 6px 16px rgba(0, 0, 128, 0.25);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 128, 0.35);
+  }
+
+  .btn-saffron {
+    background: linear-gradient(90deg, var(--saffron), #f57c00);
+    color: #fff;
+    box-shadow: 0 6px 16px rgba(245, 124, 0, 0.3);
+  }
+
+  .btn-saffron:hover {
+    transform: translateY(-2px);
+  }
+
+  .btn-green {
+    background: linear-gradient(90deg, var(--green), var(--green-dark));
+    color: white;
+    box-shadow: 0 6px 16px rgba(19, 136, 8, 0.28);
+  }
+
+  .btn-green:hover {
+    transform: translateY(-2px);
+  }
+
+  .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+  /* Section Intro Slide */
+  .section-intro-card {
+    background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+    border: 2px solid var(--navy);
+    border-radius: 18px;
+    padding: 32px;
+    text-align: center;
+  }
+
+  .section-icon-big {
+    font-size: 3.6rem;
+    margin-bottom: 12px;
+  }
+
+  .section-pill {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    padding: 5px 16px;
+    border-radius: 20px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  .section-intro-card h2 {
+    color: var(--navy);
+    font-size: 1.65rem;
+    margin-bottom: 8px;
+  }
+
+  .section-intro-card h4 {
+    color: var(--saffron-dark);
+    font-size: 1.08rem;
+    margin-bottom: 16px;
+  }
+
+  .section-intro-card p {
+    color: var(--text-dark);
+    font-size: 1.05rem;
+    line-height: 1.65;
+    max-width: 740px;
+    margin: 0 auto 20px;
+  }
+
+  .highlights-list {
+    list-style: none;
+    max-width: 640px;
+    margin: 0 auto 26px;
+    text-align: left;
+  }
+
+  .highlights-list li {
+    background: white;
+    padding: 10px 16px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    border-left: 4px solid var(--green);
+    font-weight: 600;
+    color: var(--text-dark);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  }
+
+  /* Question Slide */
+  .progress-wrap {
+    width: 100%;
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 99px;
+    overflow: hidden;
+    margin-bottom: 20px;
+  }
+
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--saffron), var(--green));
+    width: 0%;
+    transition: width 0.3s ease;
+  }
+
+  .q-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  .q-text {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 22px;
+    line-height: 1.5;
+  }
+
+  .options-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+
+  .option-btn {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    text-align: left;
+    padding: 15px 18px;
+    background: #f8fafc;
+    border: 2px solid #cbd5e1;
+    border-radius: 12px;
+    font-size: 1.03rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+
+  .option-btn:hover:not(:disabled) {
+    border-color: var(--navy);
+    background: #eff6ff;
+  }
+
+  .option-letter {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: white;
+    border: 2px solid var(--navy);
+    color: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+
+  .option-btn.correct {
+    background: #dcfce7;
+    border-color: var(--green);
+    color: #14532d;
+  }
+
+  .option-btn.correct .option-letter {
+    background: var(--green);
+    color: white;
+    border-color: var(--green);
+  }
+
+  .option-btn.wrong {
+    background: #fee2e2;
+    border-color: #dc2626;
+    color: #7f1d1d;
+  }
+
+  .option-btn.wrong .option-letter {
+    background: #dc2626;
+    color: white;
+    border-color: #dc2626;
+  }
+
+  .feedback-banner {
+    padding: 14px 18px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    display: none;
+  }
+
+  .feedback-banner.show-correct {
+    display: block;
+    background: #dcfce7;
+    color: #166534;
+    border: 1.5px solid #22c55e;
+  }
+
+  .feedback-banner.show-wrong {
+    display: block;
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1.5px solid #ef4444;
+  }
+
+  .q-footer {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  /* Final Slide */
+  .result-card {
+    text-align: center;
+  }
+
+  .compliment-badge {
+    display: inline-block;
+    padding: 12px 32px;
+    border-radius: 50px;
+    font-size: 1.7rem;
+    font-weight: 900;
+    letter-spacing: 0.8px;
+    margin: 12px 0;
+    text-transform: uppercase;
+  }
+
+  .comp-outstanding { background: linear-gradient(90deg, #f59e0b, #fbbf24); color: #451a03; box-shadow: 0 6px 20px rgba(245,158,11,0.35); }
+  .comp-verygood { background: linear-gradient(90deg, #16a34a, #22c55e); color: white; box-shadow: 0 6px 20px rgba(22,163,74,0.35); }
+  .comp-good { background: linear-gradient(90deg, #2563eb, #3b82f6); color: white; box-shadow: 0 6px 20px rgba(37,99,235,0.35); }
+  .comp-try { background: linear-gradient(90deg, #ea580c, #f97316); color: white; box-shadow: 0 6px 20px rgba(234,88,12,0.35); }
+
+  .score-summary-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    max-width: 680px;
+    margin: 18px auto;
+  }
+
+  .stat-box {
+    background: #f8fafc;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 14px;
+  }
+
+  .stat-box .num {
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: var(--navy);
+  }
+
+  .stat-box .lbl {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+
+  .thankyou-note {
+    background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+    border: 1.5px solid #f59e0b;
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin: 22px auto;
+    max-width: 760px;
+    text-align: center;
+  }
+
+  .thankyou-note h3 {
+    color: #92400e;
+    margin-bottom: 8px;
+    font-size: 1.25rem;
+  }
+
+  .thankyou-note p {
+    color: #78350f;
+    line-height: 1.6;
+    font-size: 0.98rem;
+  }
+
+  .qm-credit {
+    margin-top: 10px;
+    font-weight: 800;
+    color: var(--navy);
+    font-size: 1.02rem;
+  }
+
+  .cert-preview-wrap {
+    margin: 22px auto;
+    max-width: 780px;
+  }
+
+  #certCanvas {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.18);
+    border: 2px solid var(--gold);
+  }
+
+  .error-msg {
+    color: #dc2626;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-top: 6px;
+    display: none;
+  }
+</style>
+</head>
+<body>
+
+<div class="app-container">
+  <div class="tricolor-bar"></div>
+
+  <!-- Top Status Bar (Hidden on Welcome Slide) -->
+  <div class="quiz-header" id="quizHeader" style="display:none;">
+    <div class="school-mini">🇮🇳 Central Railway Sr Sec (EM) School, Bhusawal</div>
+    <div class="status-badges">
+      <span class="badge" id="hdrParticipant">Participant</span>
+      <span class="badge" id="hdrSection">Section 1/5</span>
+      <span class="badge score-badge" id="hdrScore">Score: 0</span>
+    </div>
+  </div>
+
+  <!-- SLIDE 1: WELCOME & REGISTRATION -->
+  <div class="slide active" id="slideWelcome">
+    <div class="welcome-banner">
+      <div class="welcome-inner">
+        <div class="chakra-emblem">☸</div>
+        <div class="rdc-tag">REPUBLIC DAY CELEBRATIONS 2027 • CITIZEN ENGAGEMENT QUIZ</div>
+        <h1 class="school-title-main">Central Railway Sr Sec (EM) School, Bhusawal</h1>
+
+        <div class="wishes-box">
+          <h2>🇮🇳 Heartiest Good Wishes for Republic Day Celebration 2027 🇮🇳</h2>
+          <p>
+            On the proud occasion of the <strong>78th Republic Day Celebrations 2027</strong>, we extend warm patriotic greetings to all our students, parents, and esteemed guests. May the ideals of Justice, Liberty, Equality, and Fraternity enshrined in our Constitution guide us towards building a stronger, united, and self-reliant Bharat!
+          </p>
+          <div class="wishes-sign">— Best Wishes from Principal &amp; Staff, Central Railway Sr Sec (EM) School, Bhusawal</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rules-card">
+      <h3>📋 Quiz Structure &amp; Marking Scheme</h3>
+      <div class="rules-grid">
+        <div class="rule-pill neutral">📚 5 Sections × 10 Questions = 50 Questions (Max 100 Marks)</div>
+        <div class="rule-pill plus">✅ Correct Answer: +2 Marks</div>
+        <div class="rule-pill minus">❌ Wrong Answer: -1 Mark</div>
+      </div>
+    </div>
+
+    <div class="reg-form">
+      <h3>📝 Participant Registration</h3>
+      <div class="form-group">
+        <label for="inpName">Full Name *</label>
+        <input type="text" id="inpName" placeholder="Enter your Full Name (e.g., Aarav Sharma)" autocomplete="name">
+      </div>
+      <div class="form-row-2">
+        <div class="form-group">
+          <label for="inpClass">Class / Category *</label>
+          <select id="inpClass" onchange="handleClassChange()">
+            <option value="">-- Select Class / Guest --</option>
+            <option value="Class 6">Class 6</option>
+            <option value="Class 7">Class 7</option>
+            <option value="Class 8">Class 8</option>
+            <option value="Class 9">Class 9</option>
+            <option value="Class 10">Class 10</option>
+            <option value="Class 11">Class 11</option>
+            <option value="Class 12">Class 12</option>
+            <option value="Guest">Guest</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="inpSection" id="lblSection">Section *</label>
+          <input type="text" id="inpSection" placeholder="Enter Section (e.g., A, B, C or N/A for Guest)">
+        </div>
+      </div>
+      <div class="error-msg" id="regError">Please enter your Full Name, select Class/Guest, and enter Section.</div>
+      <div style="text-align:center; margin-top: 14px;">
+        <button class="btn btn-primary" onclick="startQuiz()">Start Republic Day Quiz 🚀</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 2: SECTION INTRODUCTION -->
+  <div class="slide" id="slideSectionIntro">
+    <div class="section-intro-card">
+      <div class="section-icon-big" id="secIntroIcon">🇮🇳</div>
+      <div class="section-pill" id="secIntroBadge">SECTION 1 OF 5</div>
+      <h2 id="secIntroTitle">Section Title</h2>
+      <h4 id="secIntroSubtitle">Section Subtitle</h4>
+      <p id="secIntroText">Introduction paragraph.</p>
+      <ul class="highlights-list" id="secIntroHighlights"></ul>
+      <button class="btn btn-saffron" onclick="beginSectionQuestions()">Begin Section Questions ➡️</button>
+    </div>
+  </div>
+
+  <!-- SLIDE 3: QUESTION SLIDE -->
+  <div class="slide" id="slideQuestion">
+    <div class="progress-wrap">
+      <div class="progress-fill" id="progressBar"></div>
+    </div>
+    <div class="q-meta">
+      <span id="qSectionLabel">Section 1</span>
+      <span id="qNumberLabel">Question 1 of 10 (Overall 1/50)</span>
+    </div>
+    <div class="q-text" id="qText">Question goes here?</div>
+    <div class="options-list" id="optionsContainer"></div>
+    <div class="feedback-banner" id="feedbackBanner"></div>
+    <div class="q-footer">
+      <button class="btn btn-primary" id="btnNextQ" onclick="nextStep()" disabled>Next ➡️</button>
+    </div>
+  </div>
+
+  <!-- SLIDE 4: FINAL THANK YOU & DOWNLOADABLE JPG CERTIFICATE -->
+  <div class="slide" id="slideFinal">
+    <div class="result-card">
+      <div class="rdc-tag">🎉 QUIZ COMPLETED • REPUBLIC DAY CELEBRATIONS 2027 🎉</div>
+      <h2 style="color: var(--navy); font-size: 1.7rem; margin-top: 6px;">Congratulations, <span id="resName">Participant</span>!</h2>
+      <p style="color: var(--text-muted); font-weight: 600;" id="resMeta">Class &amp; Section</p>
+
+      <div id="complimentBadge" class="compliment-badge comp-outstanding">OUTSTANDING!</div>
+
+      <div class="score-summary-box">
+        <div class="stat-box">
+          <div class="num" id="resScore">0</div>
+          <div class="lbl">Total Marks (Max 100)</div>
+        </div>
+        <div class="stat-box">
+          <div class="num" style="color: var(--green);" id="resCorrect">0</div>
+          <div class="lbl">Correct (+2 each)</div>
+        </div>
+        <div class="stat-box">
+          <div class="num" style="color: #dc2626;" id="resWrong">0</div>
+          <div class="lbl">Wrong (-1 each)</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">50</div>
+          <div class="lbl">Total Questions</div>
+        </div>
+      </div>
+
+      <div class="thankyou-note">
+        <h3>🙏 Thank You for Your Patriotic Participation!</h3>
+        <p>
+          Thank you for participating enthusiastically in the Republic Day Celebrations 2027 Nationwide Citizen Engagement Quiz. Your curiosity, discipline, and love for our Motherland reflect the true spirit of young and responsible citizens of India. Keep learning and serving the nation with pride!
+        </p>
+        <div class="qm-credit">
+          — Sh. S.K. Upadhyay, Librarian &amp; Quiz Master<br>
+          Central Railway Sr Sec (EM) School, Bhusawal
+        </div>
+      </div>
+
+      <div class="cert-preview-wrap">
+        <h3 style="color: var(--navy); margin-bottom: 10px;">📜 Your Official Certificate of Appreciation</h3>
+        <canvas id="certCanvas" width="1400" height="990"></canvas>
+        <div style="margin-top: 16px;">
+          <button class="btn btn-green" onclick="downloadCertificateJPG()">⬇️ Download Certificate (JPG)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  let participant = { name: "", cls: "", section: "" };
+  let currentSecIdx = 0;
+  let currentQIdx = 0;
+  let score = 0;
+  let correctCount = 0;
+  let wrongCount = 0;
+  let answeredCurrent = false;
+
+  function showSlide(slideId) {
+    document.querySelectorAll('.slide').forEach(s => s.classList.remove('active'));
+    document.getElementById(slideId).classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function handleClassChange() {
+    const cls = document.getElementById('inpClass').value;
+    const secInput = document.getElementById('inpSection');
+    if (cls === 'Guest') {
+      secInput.value = 'Guest';
+    } else if (secInput.value === 'Guest') {
+      secInput.value = '';
+    }
+  }
+
+  function startQuiz() {
+    const name = document.getElementById('inpName').value.trim();
+    const cls = document.getElementById('inpClass').value;
+    let sec = document.getElementById('inpSection').value.trim();
+
+    if (!name || !cls || (!sec && cls !== 'Guest')) {
+      document.getElementById('regError').style.display = 'block';
+      return;
+    }
+    if (cls === 'Guest' && !sec) sec = 'Guest';
+    document.getElementById('regError').style.display = 'none';
+
+    participant = { name, cls, section: sec };
+    currentSecIdx = 0;
+    currentQIdx = 0;
+    score = 0;
+    correctCount = 0;
+    wrongCount = 0;
+
+    document.getElementById('quizHeader').style.display = 'flex';
+    const classLabel = cls === 'Guest' ? 'Guest' : `${cls} (${sec})`;
+    document.getElementById('hdrParticipant').textContent = `👤 ${name} • ${classLabel}`;
+    updateScoreHeader();
+    loadSectionIntro();
+  }
+
+  function updateScoreHeader() {
+    document.getElementById('hdrScore').textContent = `Score: ${score}`;
+    document.getElementById('hdrSection').textContent = `Section ${currentSecIdx + 1}/5`;
+  }
+
+  function loadSectionIntro() {
+    const sec = QUIZ_SECTIONS[currentSecIdx];
+    updateScoreHeader();
+    document.getElementById('secIntroIcon').textContent = sec.icon;
+    document.getElementById('secIntroBadge').textContent = `SECTION ${sec.id} OF 5`;
+    document.getElementById('secIntroTitle').textContent = sec.title;
+    document.getElementById('secIntroSubtitle').textContent = sec.subtitle;
+    document.getElementById('secIntroText').textContent = sec.intro;
+
+    const ul = document.getElementById('secIntroHighlights');
+    ul.innerHTML = '';
+    sec.highlights.forEach(h => {
+      const li = document.createElement('li');
+      li.textContent = '✨ ' + h;
+      ul.appendChild(li);
+    });
+
+    showSlide('slideSectionIntro');
+  }
+
+  function beginSectionQuestions() {
+    currentQIdx = 0;
+    loadQuestion();
+  }
+
+  function loadQuestion() {
+    answeredCurrent = false;
+    const sec = QUIZ_SECTIONS[currentSecIdx];
+    const qObj = sec.questions[currentQIdx];
+    const overallQ = currentSecIdx * 10 + currentQIdx + 1;
+
+    updateScoreHeader();
+    document.getElementById('progressBar').style.width = `${((overallQ - 1) / 50) * 100}%`;
+    document.getElementById('qSectionLabel').textContent = sec.title;
+    document.getElementById('qNumberLabel').textContent = `Question ${currentQIdx + 1} of 10 (Overall ${overallQ}/50)`;
+    document.getElementById('qText').textContent = `Q${overallQ}. ${qObj.q}`;
+
+    const fb = document.getElementById('feedbackBanner');
+    fb.className = 'feedback-banner';
+    fb.textContent = '';
+
+    const btnNext = document.getElementById('btnNextQ');
+    btnNext.disabled = true;
+    if (currentQIdx === 9 && currentSecIdx === 4) {
+      btnNext.textContent = 'Finish Quiz & View Certificate 🏆';
+    } else if (currentQIdx === 9) {
+      btnNext.textContent = 'Proceed to Next Section ➡️';
+    } else {
+      btnNext.textContent = 'Next Question ➡️';
+    }
+
+    const optContainer = document.getElementById('optionsContainer');
+    optContainer.innerHTML = '';
+    const letters = ['A', 'B', 'C', 'D'];
+
+    qObj.options.forEach((optText, idx) => {
+      const btn = document.createElement('button');
+      btn.className = 'option-btn';
+      btn.innerHTML = `<span class="option-letter">${letters[idx]}</span><span>${optText}</span>`;
+      btn.onclick = () => selectAnswer(idx, btn);
+      optContainer.appendChild(btn);
+    });
+
+    showSlide('slideQuestion');
+  }
+
+  function selectAnswer(selectedIdx, btnElem) {
+    if (answeredCurrent) return;
+    answeredCurrent = true;
+
+    const sec = QUIZ_SECTIONS[currentSecIdx];
+    const qObj = sec.questions[currentQIdx];
+    const allBtns = document.querySelectorAll('.option-btn');
+    allBtns.forEach(b => b.disabled = true);
+
+    const fb = document.getElementById('feedbackBanner');
+
+    if (selectedIdx === qObj.ans) {
+      btnElem.classList.add('correct');
+      score += 2;
+      correctCount++;
+      fb.className = 'feedback-banner show-correct';
+      fb.textContent = '✅ Correct Answer! +2 Marks awarded.';
+    } else {
+      btnElem.classList.add('wrong');
+      allBtns[qObj.ans].classList.add('correct');
+      score -= 1;
+      wrongCount++;
+      fb.className = 'feedback-banner show-wrong';
+      fb.textContent = `❌ Incorrect! -1 Mark deducted. Correct Answer: ${qObj.options[qObj.ans]}`;
+    }
+
+    updateScoreHeader();
+    document.getElementById('btnNextQ').disabled = false;
+  }
+
+  function nextStep() {
+    if (currentQIdx < 9) {
+      currentQIdx++;
+      loadQuestion();
+    } else if (currentSecIdx < 4) {
+      currentSecIdx++;
+      loadSectionIntro();
+    } else {
+      finishQuiz();
+    }
+  }
+
+  function getCompliment(marks) {
+    if (marks >= 45) {
+      return { text: "🌟 Outstanding! 🌟", cls: "comp-outstanding", short: "OUTSTANDING" };
+    } else if (marks >= 40) {
+      return { text: "👏 Very Good! 👏", cls: "comp-verygood", short: "VERY GOOD" };
+    } else if (marks >= 30) {
+      return { text: "👍 Good! 👍", cls: "comp-good", short: "GOOD" };
+    } else {
+      return { text: "💪 Try ... Try ... Try! 💪", cls: "comp-try", short: "KEEP STRIVING" };
+    }
+  }
+
+  function finishQuiz() {
+    document.getElementById('progressBar').style.width = '100%';
+    document.getElementById('resName').textContent = participant.name;
+    const classStr = participant.cls === 'Guest' ? 'Guest Participant' : `${participant.cls} - Section ${participant.section}`;
+    document.getElementById('resMeta').textContent = classStr;
+
+    document.getElementById('resScore').textContent = score;
+    document.getElementById('resCorrect').textContent = correctCount;
+    document.getElementById('resWrong').textContent = wrongCount;
+
+    const comp = getCompliment(score);
+    const badge = document.getElementById('complimentBadge');
+    badge.textContent = comp.text;
+    badge.className = 'compliment-badge ' + comp.cls;
+
+    // Report to SCORM LMS if active
+    setSCORMScoreAndStatus(Math.max(0, score), 100, 0, {
+      participant,
+      score,
+      correctCount,
+      wrongCount,
+      compliment: comp.short
+    });
+
+    generateCertificateCanvas(comp.short);
+    showSlide('slideFinal');
+  }
+
+  function generateCertificateCanvas(complimentTitle) {
+    const canvas = document.getElementById('certCanvas');
+    const ctx = canvas.getContext('2d');
+    const W = canvas.width;
+    const H = canvas.height;
+
+    // Cream / Ivory Background
+    const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+    bgGrad.addColorStop(0, '#FFFDF7');
+    bgGrad.addColorStop(0.5, '#FFFFFF');
+    bgGrad.addColorStop(1, '#F6FBF6');
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, W, H);
+
+    // Tricolor Top & Bottom Ribbons
+    ctx.fillStyle = '#FF9933';
+    ctx.fillRect(0, 0, W, 22);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(0, 22, W, 14);
+    ctx.fillStyle = '#138808';
+    ctx.fillRect(0, 36, W, 22);
+
+    ctx.fillStyle = '#FF9933';
+    ctx.fillRect(0, H - 58, W, 22);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(0, H - 36, W, 14);
+    ctx.fillStyle = '#138808';
+    ctx.fillRect(0, H - 22, W, 22);
+
+    // Ornate Outer & Inner Borders
+    ctx.strokeStyle = '#000080';
+    ctx.lineWidth = 6;
+    ctx.strokeRect(42, 76, W - 84, H - 152);
+
+    ctx.strokeStyle = '#D4AF37';
+    ctx.lineWidth = 3;
+    ctx.strokeRect(56, 90, W - 112, H - 180);
+
+    // Ashoka Chakra Emblem at Top Center
+    const cx = W / 2, cy = 155, r = 38;
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0, Math.PI * 2);
+    ctx.strokeStyle = '#000080';
+    ctx.lineWidth = 3.5;
+    ctx.stroke();
+    for (let i = 0; i < 24; i++) {
+      const ang = (i * Math.PI) / 12;
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.lineTo(cx + r * Math.cos(ang), cy + r * Math.sin(ang));
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+    }
+
+    // School Header
+    ctx.textAlign = 'center';
+    ctx.fillStyle = '#000080';
+    ctx.font = 'bold 34px Georgia, serif';
+    ctx.fillText('CENTRAL RAILWAY SR SEC (EM) SCHOOL, BHUSAWAL', W / 2, 238);
+
+    ctx.fillStyle = '#138808';
+    ctx.font = 'bold 21px Segoe UI, sans-serif';
+    ctx.fillText('REPUBLIC DAY CELEBRATIONS 2027 • NATIONWIDE CITIZEN ENGAGEMENT', W / 2, 275);
+
+    // Certificate Title
+    ctx.fillStyle = '#B8860B';
+    ctx.font = 'bold 52px Georgia, serif';
+    ctx.fillText('CERTIFICATE OF APPRECIATION', W / 2, 355);
+
+    // Divider line
+    ctx.beginPath();
+    ctx.moveTo(340, 375);
+    ctx.lineTo(W - 340, 375);
+    ctx.strokeStyle = '#FF9933';
+    ctx.lineWidth = 3;
+    ctx.stroke();
+
+    // Presentation Text
+    ctx.fillStyle = '#334155';
+    ctx.font = 'italic 25px Georgia, serif';
+    ctx.fillText('This certificate is proudly presented to', W / 2, 430);
+
+    // Participant Name
+    ctx.fillStyle = '#000080';
+    ctx.font = 'bold 46px Georgia, serif';
+    ctx.fillText(participant.name.toUpperCase(), W / 2, 495);
+
+    // Underline under name
+    const nameWidth = Math.min(820, Math.max(420, ctx.measureText(participant.name.toUpperCase()).width + 80));
+    ctx.beginPath();
+    ctx.moveTo(W / 2 - nameWidth / 2, 510);
+    ctx.lineTo(W / 2 + nameWidth / 2, 510);
+    ctx.strokeStyle = '#D4AF37';
+    ctx.lineWidth = 2.5;
+    ctx.stroke();
+
+    // Class / Section line
+    const classLine = participant.cls === 'Guest'
+      ? 'Category: Guest Participant'
+      : `Class: ${participant.cls}   |   Section: ${participant.section}`;
+    ctx.fillStyle = '#1e293b';
+    ctx.font = 'bold 24px Segoe UI, sans-serif';
+    ctx.fillText(classLine, W / 2, 552);
+
+    // Appreciation Body Text
+    ctx.fillStyle = '#334155';
+    ctx.font = '23px Georgia, serif';
+    ctx.fillText('for active and patriotic participation in the Online Quiz on Republic Day Relevance,', W / 2, 608);
+    ctx.fillText('Armed Forces & RPF, Indian States & Heritage, and Indian Railways as the Nation’s Lifeline,', W / 2, 644);
+    ctx.fillText(`securing ${score} / 100 Marks (${complimentTitle}).`, W / 2, 680);
+
+    // Good Wishes Line
+    ctx.fillStyle = '#138808';
+    ctx.font = 'bold italic 23px Georgia, serif';
+    ctx.fillText('We extend our Heartiest Good Wishes for a Glorious Republic Day 2027 and a Bright Future!', W / 2, 735);
+
+    // Signatures Section
+    const leftX = 340;
+    const rightX = W - 340;
+    const sigY = 845;
+
+    // Stylized Digital Signatures
+    ctx.fillStyle = '#000080';
+    ctx.font = 'italic 28px Georgia, serif';
+    ctx.fillText('S. K. Upadhyay', leftX, sigY - 14);
+    ctx.fillText('S. N. Chhawal', rightX, sigY - 14);
+
+    ctx.beginPath();
+    ctx.moveTo(leftX - 160, sigY);
+    ctx.lineTo(leftX + 160, sigY);
+    ctx.moveTo(rightX - 160, sigY);
+    ctx.lineTo(rightX + 160, sigY);
+    ctx.strokeStyle = '#475569';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    ctx.fillStyle = '#0f172a';
+    ctx.font = 'bold 21px Segoe UI, sans-serif';
+    ctx.fillText('Santosh Kumar Upadhyay', leftX, sigY + 30);
+    ctx.fillText('Satya Narayan Chhawal', rightX, sigY + 30);
+
+    ctx.fillStyle = '#475569';
+    ctx.font = '18px Segoe UI, sans-serif';
+    ctx.fillText('School Coordinator & Librarian', leftX, sigY + 56);
+    ctx.fillText('Principal', rightX, sigY + 56);
+
+    ctx.font = '16px Segoe UI, sans-serif';
+    ctx.fillText('Central Railway Sr Sec (EM) School, Bhusawal', leftX, sigY + 80);
+    ctx.fillText('Central Railway Sr Sec (EM) School, Bhusawal', rightX, sigY + 80);
+  }
+
+  function downloadCertificateJPG() {
+    const canvas = document.getElementById('certCanvas');
+    const link = document.createElement('a');
+    const safeName = participant.name.replace(/[^a-zA-Z0-9_-]/g, '_');
+    link.download = `RDC2027_Certificate_${safeName}.jpg`;
+    link.href = canvas.toDataURL('image/jpeg', 0.95);
+    link.click();
+  }
+</script>
+</body>
+</html>
